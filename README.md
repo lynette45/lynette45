@@ -26,7 +26,7 @@ I am a disciplined and detail-oriented professional currently working in the man
 ## 🛠️ Tech Stack & Tools / 技術スタック
 
 ### Web & Programming
-* **Languages:** JavaScript, PHP, Python, Rust.
+* **Languages:** JavaScript, PHP, Python, Rust
 * **Tools & Workflow:** Git, GitHub, Visual Studio Code, Node.js / npm
 
 ### Design & 3D
@@ -37,7 +37,7 @@ I am a disciplined and detail-oriented professional currently working in the man
 
 ## 🚀 Featured Projects / 主な制作物
 
-* **[Wedding Invitation Web App (Aplikasi Undangan Nikah)]((https://github.com/lynette45/wedding-invitation.git))**
+* **[Wedding Invitation Web App (Aplikasi Undangan Nikah)](https://github.com/lynette45/wedding-invitation)**
   * Digital wedding invitation application built to practice responsive layout, clean UI/UX, and real-world deployment.
   
 
