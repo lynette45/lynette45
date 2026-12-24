@@ -37,9 +37,9 @@ I am a disciplined and detail-oriented professional currently working in the man
 
 ## 🚀 Featured Projects / 主な制作物
 
-* **[Wedding Invitation Web App (Aplikasi Undangan Nikah)](https://github.com/USERNAME/NAMA-REPO)**
+* **[Wedding Invitation Web App (Aplikasi Undangan Nikah)]((https://github.com/lynette45/wedding-invitation.git))**
   * Digital wedding invitation application built to practice responsive layout, clean UI/UX, and real-world deployment.
-  * (Ganti link di atas dengan tautan repository undangan pernikahanmu yang baru di-upload)
+  
 
 ---
 
